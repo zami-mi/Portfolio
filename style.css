@@ -559,7 +559,7 @@ h1, h2, h3, h4 {
   border-radius: 50%;
   overflow: hidden;
   background: #FAF7F5;
-  border: 4px solid #FFFFFF;
+  border: 4px solid #9c2336;
 }
 
 .hero-photo-container img {
@@ -569,6 +569,12 @@ h1, h2, h3, h4 {
   object-position: center 15%;
 }
 
+.hero-new{
+  font-family: var(--font-body);
+  font-size: 1.15rem;
+  color: #5e0d19;
+  margin-bottom: 5px;
+}
 .soft-skills-container {
   background: #FFFFFF;
   border: 1px solid var(--border-subtle);
@@ -600,7 +606,7 @@ h1, h2, h3, h4 {
 
 .soft-grid {
   display: grid;
-  grid-template-columns: repeat(5, 1fr);
+  grid-template-columns: repeat(4, 1fr);
   gap: 1.2rem;
 }
 
@@ -753,7 +759,7 @@ h1, h2, h3, h4 {
 
 .projects-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 1.4rem;
   align-items: stretch;
 }
